@@ -1,7 +1,7 @@
-<h1 align="center">Burak Gökmen Çelik</h1>
+<h1 align="center">Gökmen Çelik</h1>
 
 <p align="center">
-  <code>gokmeneth</code> · indie products · AI tools · digital publishing
+  <code>gokmeneth</code> · indie products · AI agents · digital publishing
 </p>
 
 <p align="center">
@@ -21,48 +21,55 @@
 
 ---
 
-### Selam, ben Burak.
+### Hey, I'm Gökmen.
 
-İnternette beni çoğunlukla **gokmeneth** kullanıcı adıyla tanıyor olabilirsiniz.
+Most people online know me as **gokmeneth**.
 
-2019'dan itibaren Web3, kripto ve topluluk dünyasında çalıştım. Bugün odağım; küçük ama işe yarayan internet ürünleri, yapay zekâ araçları, dijital yayıncılık ve bağımsız projeler geliştirmek.
+I spent more than five years working across Web3, crypto, and community building. These days, I focus on independent internet products, AI-native development, digital publishing, and turning small ideas into useful software.
 
-> İyi internet ürünlerinin küçük, anlaşılır ve gerçekten işe yarar olması gerektiğine inanıyorum.
+> I believe the best internet products are small, understandable, and genuinely useful.
 
-### Şu sıralar
+### AI-native toolkit
 
-- **[gokmens.com](https://gokmens.com)** üzerinde teknoloji, yapay zekâ, üretkenlik ve modern hayat üzerine yazıyorum.
-- Yapay zekâyı gerçek ürün akışlarına bağlayan küçük araçlar ve deneyler geliştiriyorum.
-- **[varsak.net](https://varsak.net)** ile yerel tarih ve kültür için kaynaklı bir dijital hafıza oluşturuyorum.
+I prefer combining specialized editors, coding agents, and autonomous systems instead of relying on a single model or development environment.
 
-### Seçili projeler
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <strong>Editors & Workspaces</strong>
+      <br /><br />
+      <img src="https://img.shields.io/badge/Cursor-111111?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" />
+      <br />
+      <img src="https://img.shields.io/badge/Zed-084CCF?style=flat-square&logo=zedindustries&logoColor=white" alt="Zed" />
+      <br />
+      <img src="https://img.shields.io/badge/Antigravity-4285F4?style=flat-square&logo=google&logoColor=white" alt="Antigravity" />
+    </td>
+    <td width="33%" valign="top" align="center">
+      <strong>Coding Agents</strong>
+      <br /><br />
+      <img src="https://img.shields.io/badge/OpenAI_Codex-000000?style=flat-square&logo=openai&logoColor=white" alt="OpenAI Codex" />
+      <br />
+      <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
+      <br />
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+      <br />
+      <img src="https://img.shields.io/badge/Devin-6C47FF?style=flat-square&logoColor=white" alt="Devin" />
+    </td>
+    <td width="33%" valign="top" align="center">
+      <strong>Agent Systems</strong>
+      <br /><br />
+      <img src="https://img.shields.io/badge/Hermes_Agent-2D3748?style=flat-square&logoColor=white" alt="Hermes Agent" />
+      <br />
+      <img src="https://img.shields.io/badge/OpenClaw-E54B4B?style=flat-square&logoColor=white" alt="OpenClaw" />
+    </td>
+  </tr>
+</table>
 
-| Proje | Ne işe yarıyor? |
-| --- | --- |
-| **[Kişisel Blog](https://gokmens.com)** · [repo](https://github.com/gokmency/blog) | MDX tabanlı kişisel yayın, portfolyo ve deney alanım. |
-| **[varsak.net](https://varsak.net)** · [repo](https://github.com/gokmency/varsak-caravan-story) | Antalya Varsak'ın yerel tarihi, kültürü, kaynakçası ve sözlü hafızası için dijital platform. |
-| **[Grainz3D AI](https://github.com/gokmency/grainzai3d)** | Metinden parametrik CAD ve 3D içerik üretmeye odaklanan tarayıcı tabanlı araç. |
-| **[macOS Desktop Experience](https://github.com/gokmency/macOS-Desktop-Experience)** | Tarayıcıda çalışan, sürüklenebilir pencereler ve işlevsel uygulamalar içeren masaüstü deneyi. |
-
-### Kullandığım araçlar
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-</p>
-
-### GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gokmency&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub istatistikleri" />
-</p>
 
 ---
 
 <p align="center">
-  Bir fikir hakkında konuşmak, bilgi alışverişi yapmak veya birlikte bir şeyler geliştirmek için <a href="https://t.me/gokmenceliks">Telegram'dan yazabilirsiniz</a>.
+  Have an idea, want to exchange notes, or build something together?
+  <br />
+  <a href="https://t.me/gokmenceliks"><strong>Send me a message on Telegram.</strong></a>
 </p>
