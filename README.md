@@ -1,4 +1,4 @@
-<h1 align="center">Gökmen Çelik</h1>
+<h1 align="center">Burak Gökmen Çelik</h1>
 
 <p align="center">
   <code>gokmeneth</code> · indie products · AI agents · digital publishing
